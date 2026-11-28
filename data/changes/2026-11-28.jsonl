@@ -813,3 +813,9 @@
 {"domain":"mymoviz.co","rank":77166,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-11-28T22:09:50.340Z"}
 {"domain":"winvest.com","rank":89782,"field":"mtaSts.mode","kind":"removed","from":"enforce","to":null,"ts":"2026-11-28T22:09:50.340Z"}
 {"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-11-28T22:44:40.200Z"}
+{"domain":"jpush.cn","rank":3170,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-11-28T23:46:03.536Z"}
+{"domain":"jpush.cn","rank":3170,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-11-28T23:46:03.536Z"}
+{"domain":"jpush.cn","rank":3170,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-11-28T23:46:03.536Z"}
+{"domain":"dreametech.com","rank":47623,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-11-28T23:46:03.536Z"}
+{"domain":"dreametech.com","rank":47623,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-11-28T23:46:03.536Z"}
+{"domain":"dreametech.com","rank":47623,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-11-28T23:46:03.536Z"}

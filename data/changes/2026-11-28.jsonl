@@ -673,3 +673,8 @@
 {"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-11-28T17:24:35.054Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-11-28T17:24:35.054Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-11-28T17:24:35.054Z"}
+{"domain":"letras.mus.br","rank":1613,"field":"spf.allQualifier","kind":"modified","from":"-","to":"~","ts":"2026-11-28T17:33:33.301Z"}
+{"domain":"accessnow.org","rank":45211,"field":"mtaSts.mode","kind":"added","from":null,"to":"testing","ts":"2026-11-28T17:33:33.301Z"}
+{"domain":"netproserver.com","rank":64448,"field":"spf.allQualifier","kind":"modified","from":"-","to":"~","ts":"2026-11-28T17:33:33.301Z"}
+{"domain":"burnabyschools.ca","rank":86301,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-11-28T17:33:33.301Z"}
+{"domain":"muni.cz","rank":6122,"field":"mtaSts.mode","kind":"removed","from":"testing","to":null,"ts":"2026-11-28T17:33:33.301Z"}

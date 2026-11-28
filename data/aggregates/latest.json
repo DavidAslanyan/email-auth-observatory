@@ -2,14 +2,14 @@
   "date": "2026-11-28",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.0061,
+  "unknownRate": 0.00609,
   "degraded": false,
   "totals": {
     "spf": {
       "present": 71116,
       "allQualifier": {
-        "-all": 31964,
-        "~all": 35598,
+        "-all": 31963,
+        "~all": 35599,
         "?all": 1498,
         "+all": 24
       },
@@ -57,8 +57,8 @@
         "spf": {
           "present": 31976,
           "allQualifier": {
-            "-all": 13664,
-            "~all": 17018,
+            "-all": 13663,
+            "~all": 17019,
             "?all": 563,
             "+all": 7
           },
@@ -269,7 +269,7 @@
           "present": 119,
           "mode": {
             "enforce": 53,
-            "testing": 49,
+            "testing": 50,
             "none": 1
           }
         },
@@ -617,8 +617,8 @@
         "spf": {
           "present": 410,
           "allQualifier": {
-            "-all": 184,
-            "~all": 200,
+            "-all": 185,
+            "~all": 199,
             "?all": 10
           },
           "exceedsLookupLimit": 0
@@ -850,8 +850,8 @@
         "spf": {
           "present": 1229,
           "allQualifier": {
-            "-all": 681,
-            "~all": 508,
+            "-all": 680,
+            "~all": 509,
             "?all": 24,
             "+all": 1
           },
@@ -2447,7 +2447,7 @@
         "mtaSts": {
           "present": 14,
           "mode": {
-            "testing": 5,
+            "testing": 4,
             "enforce": 8
           }
         },
@@ -26393,7 +26393,7 @@
           "present": 596,
           "mode": {
             "enforce": 300,
-            "testing": 189,
+            "testing": 188,
             "none": 7
           }
         },
@@ -26416,8 +26416,8 @@
         "spf": {
           "present": 12967,
           "allQualifier": {
-            "-all": 8410,
-            "~all": 4259,
+            "-all": 8411,
+            "~all": 4258,
             "?all": 74,
             "+all": 1
           },
@@ -26464,8 +26464,8 @@
         "spf": {
           "present": 4354,
           "allQualifier": {
-            "-all": 3220,
-            "~all": 971,
+            "-all": 3219,
+            "~all": 972,
             "?all": 74,
             "+all": 1
           },
@@ -26512,8 +26512,8 @@
         "spf": {
           "present": 18781,
           "allQualifier": {
-            "~all": 12745,
-            "-all": 5402,
+            "~all": 12746,
+            "-all": 5401,
             "?all": 375,
             "+all": 6
           },
@@ -26537,7 +26537,7 @@
           "present": 728,
           "mode": {
             "enforce": 296,
-            "testing": 298,
+            "testing": 299,
             "none": 5
           }
         },
@@ -27353,7 +27353,7 @@
           "present": 1790,
           "mode": {
             "enforce": 804,
-            "testing": 680,
+            "testing": 681,
             "none": 19
           }
         },
@@ -27377,8 +27377,8 @@
         "spf": {
           "present": 6798,
           "allQualifier": {
-            "~all": 3020,
-            "-all": 3434,
+            "~all": 3021,
+            "-all": 3433,
             "?all": 131,
             "+all": 3
           },
@@ -27402,7 +27402,7 @@
           "present": 254,
           "mode": {
             "enforce": 128,
-            "testing": 99,
+            "testing": 98,
             "none": 4
           }
         },

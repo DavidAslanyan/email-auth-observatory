@@ -2,7 +2,7 @@
   "date": "2026-11-28",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.0061,
+  "unknownRate": 0.00609,
   "degraded": false,
   "totals": {
     "spf": {
@@ -41,8 +41,8 @@
       "present": 2494
     },
     "dnssec": {
-      "unsigned": 91135,
-      "signed": 8632,
+      "unsigned": 91134,
+      "signed": 8633,
       "unknown": 233
     },
     "mx": {
@@ -90,8 +90,8 @@
           "present": 1159
         },
         "dnssec": {
-          "unsigned": 42276,
-          "signed": 3217,
+          "unsigned": 42275,
+          "signed": 3218,
           "unknown": 103
         },
         "mx": {
@@ -26641,8 +26641,8 @@
           "present": 96
         },
         "dnssec": {
-          "unsigned": 2925,
-          "signed": 310
+          "unsigned": 2924,
+          "signed": 311
         },
         "mx": {
           "present": 3235,
@@ -27316,8 +27316,8 @@
           "present": 42
         },
         "dnssec": {
-          "unsigned": 895,
-          "signed": 105
+          "unsigned": 894,
+          "signed": 106
         },
         "mx": {
           "present": 703,

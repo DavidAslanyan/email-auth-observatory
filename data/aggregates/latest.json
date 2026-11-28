@@ -6,10 +6,10 @@
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71122,
+      "present": 71120,
       "allQualifier": {
-        "-all": 31968,
-        "~all": 35601,
+        "-all": 31967,
+        "~all": 35600,
         "?all": 1500,
         "+all": 24
       },
@@ -55,10 +55,10 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 31979,
+          "present": 31978,
           "allQualifier": {
             "-all": 13664,
-            "~all": 17021,
+            "~all": 17020,
             "?all": 564,
             "+all": 7
           },
@@ -198,9 +198,9 @@
       "domainsObserved": 1434,
       "totals": {
         "spf": {
-          "present": 697,
+          "present": 696,
           "allQualifier": {
-            "-all": 501,
+            "-all": 500,
             "~all": 177,
             "?all": 3
           },
@@ -26369,9 +26369,9 @@
       "domainsObserved": 29207,
       "totals": {
         "spf": {
-          "present": 26109,
+          "present": 26108,
           "allQualifier": {
-            "-all": 11564,
+            "-all": 11563,
             "~all": 12872,
             "?all": 759,
             "+all": 14
@@ -26513,9 +26513,9 @@
       "domainsObserved": 20613,
       "totals": {
         "spf": {
-          "present": 18783,
+          "present": 18782,
           "allQualifier": {
-            "~all": 12748,
+            "~all": 12747,
             "-all": 5402,
             "?all": 375,
             "+all": 6
@@ -27329,10 +27329,10 @@
       "domainsObserved": 90000,
       "totals": {
         "spf": {
-          "present": 63560,
+          "present": 63559,
           "allQualifier": {
             "-all": 28099,
-            "~all": 32306,
+            "~all": 32305,
             "?all": 1350,
             "+all": 21
           },
@@ -27378,10 +27378,10 @@
       "domainsObserved": 9000,
       "totals": {
         "spf": {
-          "present": 6799,
+          "present": 6798,
           "allQualifier": {
             "~all": 3021,
-            "-all": 3434,
+            "-all": 3433,
             "?all": 131,
             "+all": 3
           },

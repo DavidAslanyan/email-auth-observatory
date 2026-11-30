@@ -306,3 +306,8 @@
 {"domain":"bpexch.pro","rank":92252,"field":"dmarc.adkim","kind":"added","from":null,"to":"r","ts":"2026-11-30T08:36:50.917Z"}
 {"domain":"bpexch.pro","rank":92252,"field":"dmarc.aspf","kind":"added","from":null,"to":"r","ts":"2026-11-30T08:36:50.917Z"}
 {"domain":"bpexch.pro","rank":92252,"field":"mx.provider","kind":"removed","from":"amazon-ses","to":null,"ts":"2026-11-30T08:36:50.917Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-11-30T09:30:49.898Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-11-30T09:30:49.898Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-11-30T09:30:49.898Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-11-30T09:30:49.898Z"}
+{"domain":"live.com","rank":24,"field":"mtaSts.mode","kind":"removed","from":"enforce","to":null,"ts":"2026-11-30T09:30:49.898Z"}

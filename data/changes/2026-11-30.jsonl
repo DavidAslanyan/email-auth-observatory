@@ -574,3 +574,5 @@
 {"domain":"favcomic.com","rank":67538,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-11-30T19:25:59.872Z"}
 {"domain":"favcomic.com","rank":67538,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-11-30T19:25:59.872Z"}
 {"domain":"bgov.com","rank":71160,"field":"dmarc.pct","kind":"removed","from":50,"to":null,"ts":"2026-11-30T19:25:59.872Z"}
+{"domain":"live.com","rank":24,"field":"mtaSts.mode","kind":"added","from":null,"to":"enforce","ts":"2026-11-30T22:02:46.204Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-11-30T22:02:46.204Z"}

@@ -354,3 +354,6 @@
 {"domain":"fishcloud.ru","rank":38927,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-02T15:11:24.100Z"}
 {"domain":"fishcloud.ru","rank":38927,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-02T15:11:24.100Z"}
 {"domain":"afm.nl","rank":74064,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-02T15:11:24.100Z"}
+{"domain":"slt.lk","rank":14625,"field":"dmarc.sp","kind":"added","from":null,"to":"none","ts":"2026-12-02T16:53:39.499Z"}
+{"domain":"desec.io","rank":45858,"field":"mtaSts.mode","kind":"removed","from":"enforce","to":null,"ts":"2026-12-02T16:53:39.499Z"}
+{"domain":"gisnetwork.net","rank":66236,"field":"mtaSts.mode","kind":"removed","from":"testing","to":null,"ts":"2026-12-02T16:53:39.499Z"}

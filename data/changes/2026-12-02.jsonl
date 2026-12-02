@@ -75,3 +75,4 @@
 {"domain":"lottovip.info","rank":93282,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-02T02:52:01.451Z"}
 {"domain":"lottovip.info","rank":93282,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-02T02:52:01.451Z"}
 {"domain":"venyoo.ru","rank":95257,"field":"spf.allQualifier","kind":"removed","from":"?","to":null,"ts":"2026-12-02T02:52:01.451Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-02T06:37:33.631Z"}

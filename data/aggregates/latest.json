@@ -2,13 +2,13 @@
   "date": "2026-12-02",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00619,
+  "unknownRate": 0.0062,
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71166,
+      "present": 71165,
       "allQualifier": {
-        "-all": 32011,
+        "-all": 32010,
         "~all": 35605,
         "?all": 1491,
         "+all": 24
@@ -55,9 +55,9 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 31999,
+          "present": 31998,
           "allQualifier": {
-            "-all": 13675,
+            "-all": 13674,
             "~all": 17034,
             "?all": 560,
             "+all": 7
@@ -26420,9 +26420,9 @@
       "domainsObserved": 13080,
       "totals": {
         "spf": {
-          "present": 12975,
+          "present": 12974,
           "allQualifier": {
-            "-all": 8420,
+            "-all": 8419,
             "~all": 4256,
             "?all": 74,
             "+all": 1
@@ -27286,9 +27286,9 @@
       "domainsObserved": 1000,
       "totals": {
         "spf": {
-          "present": 764,
+          "present": 763,
           "allQualifier": {
-            "-all": 436,
+            "-all": 435,
             "~all": 274,
             "?all": 19
           },

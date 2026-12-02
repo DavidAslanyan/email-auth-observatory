@@ -447,3 +447,10 @@
 {"domain":"infird.com","rank":98154,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-02T21:40:44.255Z"}
 {"domain":"infird.com","rank":98154,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-02T21:40:44.255Z"}
 {"domain":"infird.com","rank":98154,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-02T21:40:44.255Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.present","kind":"modified","from":false,"to":true,"ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.hasLogo","kind":"modified","from":false,"to":true,"ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.hasVmc","kind":"modified","from":false,"to":true,"ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-02T22:26:14.755Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-12-02T22:26:14.755Z"}

@@ -1,0 +1,4 @@
+{"domain":"cdnvideo.ru","rank":627,"field":"spf.allQualifier","kind":"modified","from":"?","to":"-","ts":"2026-12-04T17:45:59.133Z"}
+{"domain":"cdnvideo.ru","rank":627,"field":"dmarc.p","kind":"modified","from":"none","to":"reject","ts":"2026-12-04T17:45:59.133Z"}
+{"domain":"cdnvideo.ru","rank":627,"field":"dmarc.adkim","kind":"added","from":null,"to":"s","ts":"2026-12-04T17:45:59.133Z"}
+{"domain":"cdnvideo.ru","rank":627,"field":"dmarc.aspf","kind":"added","from":null,"to":"s","ts":"2026-12-04T17:45:59.133Z"}

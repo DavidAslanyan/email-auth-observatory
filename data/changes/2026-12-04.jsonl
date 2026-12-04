@@ -2,3 +2,9 @@
 {"domain":"cdnvideo.ru","rank":627,"field":"dmarc.p","kind":"modified","from":"none","to":"reject","ts":"2026-12-04T17:45:59.133Z"}
 {"domain":"cdnvideo.ru","rank":627,"field":"dmarc.adkim","kind":"added","from":null,"to":"s","ts":"2026-12-04T17:45:59.133Z"}
 {"domain":"cdnvideo.ru","rank":627,"field":"dmarc.aspf","kind":"added","from":null,"to":"s","ts":"2026-12-04T17:45:59.133Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.present","kind":"modified","from":true,"to":false,"ts":"2026-12-04T23:51:11.756Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.hasLogo","kind":"modified","from":true,"to":false,"ts":"2026-12-04T23:51:11.756Z"}
+{"domain":"wikimedia.org","rank":248,"field":"bimi.hasVmc","kind":"modified","from":true,"to":false,"ts":"2026-12-04T23:51:11.756Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-04T23:51:11.756Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-04T23:51:11.756Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-04T23:51:11.756Z"}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
   "unknownRate": 0.00611,
@@ -8,9 +8,9 @@
     "spf": {
       "present": 71182,
       "allQualifier": {
-        "-all": 32031,
+        "-all": 32032,
         "~all": 35598,
-        "?all": 1492,
+        "?all": 1491,
         "+all": 24
       },
       "exceedsLookupLimit": 57
@@ -18,9 +18,9 @@
     "dmarc": {
       "present": 59940,
       "p": {
-        "none": 20973,
+        "none": 20972,
         "quarantine": 17027,
-        "reject": 21841
+        "reject": 21842
       },
       "pctBelow100": 1872
     },
@@ -481,17 +481,17 @@
           "present": 2867,
           "allQualifier": {
             "~all": 1418,
-            "-all": 1085,
-            "?all": 54
+            "-all": 1086,
+            "?all": 53
           },
           "exceedsLookupLimit": 5
         },
         "dmarc": {
           "present": 2185,
           "p": {
-            "none": 723,
+            "none": 722,
             "quarantine": 723,
-            "reject": 733
+            "reject": 734
           },
           "pctBelow100": 106
         },
@@ -26522,8 +26522,8 @@
           "present": 18788,
           "allQualifier": {
             "~all": 12733,
-            "-all": 5422,
-            "?all": 372,
+            "-all": 5423,
+            "?all": 371,
             "+all": 6
           },
           "exceedsLookupLimit": 17
@@ -26531,9 +26531,9 @@
         "dmarc": {
           "present": 17218,
           "p": {
-            "none": 6222,
+            "none": 6221,
             "quarantine": 5412,
-            "reject": 5567
+            "reject": 5568
           },
           "pctBelow100": 802
         },
@@ -27292,18 +27292,18 @@
         "spf": {
           "present": 764,
           "allQualifier": {
-            "-all": 436,
+            "-all": 437,
             "~all": 274,
-            "?all": 19
+            "?all": 18
           },
           "exceedsLookupLimit": 0
         },
         "dmarc": {
           "present": 727,
           "p": {
-            "none": 116,
+            "none": 115,
             "quarantine": 167,
-            "reject": 443
+            "reject": 444
           },
           "pctBelow100": 9
         },

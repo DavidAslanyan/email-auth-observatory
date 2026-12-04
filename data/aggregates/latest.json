@@ -6,9 +6,9 @@
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71182,
+      "present": 71181,
       "allQualifier": {
-        "-all": 32032,
+        "-all": 32031,
         "~all": 35598,
         "?all": 1491,
         "+all": 24
@@ -25,8 +25,8 @@
       "pctBelow100": 1872
     },
     "bimi": {
-      "present": 5076,
-      "hasVmc": 2931,
+      "present": 5075,
+      "hasVmc": 2930,
       "declined": 31
     },
     "mtaSts": {
@@ -55,9 +55,9 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 32005,
+          "present": 32004,
           "allQualifier": {
-            "-all": 13682,
+            "-all": 13681,
             "~all": 17030,
             "?all": 562,
             "+all": 7
@@ -261,8 +261,8 @@
           "pctBelow100": 85
         },
         "bimi": {
-          "present": 214,
-          "hasVmc": 106,
+          "present": 213,
+          "hasVmc": 105,
           "declined": 0
         },
         "mtaSts": {
@@ -26394,8 +26394,8 @@
           "pctBelow100": 579
         },
         "bimi": {
-          "present": 1076,
-          "hasVmc": 520,
+          "present": 1075,
+          "hasVmc": 519,
           "declined": 8
         },
         "mtaSts": {
@@ -26423,9 +26423,9 @@
       "domainsObserved": 13082,
       "totals": {
         "spf": {
-          "present": 12977,
+          "present": 12976,
           "allQualifier": {
-            "-all": 8422,
+            "-all": 8421,
             "~all": 4255,
             "?all": 75,
             "+all": 1
@@ -27290,9 +27290,9 @@
       "domainsObserved": 1000,
       "totals": {
         "spf": {
-          "present": 764,
+          "present": 763,
           "allQualifier": {
-            "-all": 437,
+            "-all": 436,
             "~all": 274,
             "?all": 18
           },
@@ -27308,8 +27308,8 @@
           "pctBelow100": 9
         },
         "bimi": {
-          "present": 166,
-          "hasVmc": 127,
+          "present": 165,
+          "hasVmc": 126,
           "declined": 3
         },
         "mtaSts": {

@@ -222,3 +222,6 @@
 {"domain":"fatii.ro","rank":91511,"field":"dmarc.adkim","kind":"removed","from":"r","to":null,"ts":"2026-12-05T12:05:57.225Z"}
 {"domain":"fatii.ro","rank":91511,"field":"dmarc.aspf","kind":"removed","from":"r","to":null,"ts":"2026-12-05T12:05:57.225Z"}
 {"domain":"moss.co.uk","rank":98636,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-12-05T12:05:57.225Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-05T17:48:13.634Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-05T17:48:13.634Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-05T17:48:13.634Z"}

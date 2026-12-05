@@ -6,9 +6,9 @@
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71187,
+      "present": 71188,
       "allQualifier": {
-        "-all": 32036,
+        "-all": 32037,
         "~all": 35601,
         "?all": 1491,
         "+all": 24
@@ -55,9 +55,9 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 32008,
+          "present": 32009,
           "allQualifier": {
-            "-all": 13687,
+            "-all": 13688,
             "~all": 17030,
             "?all": 561,
             "+all": 7
@@ -26424,9 +26424,9 @@
       "domainsObserved": 13084,
       "totals": {
         "spf": {
-          "present": 12979,
+          "present": 12980,
           "allQualifier": {
-            "-all": 8424,
+            "-all": 8425,
             "~all": 4255,
             "?all": 75,
             "+all": 1
@@ -27291,9 +27291,9 @@
       "domainsObserved": 1000,
       "totals": {
         "spf": {
-          "present": 763,
+          "present": 764,
           "allQualifier": {
-            "-all": 436,
+            "-all": 437,
             "~all": 274,
             "?all": 18
           },

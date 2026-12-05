@@ -311,3 +311,6 @@
 {"domain":"ovbport.ru","rank":77563,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-05T20:42:34.366Z"}
 {"domain":"ovbport.ru","rank":77563,"field":"dmarc.adkim","kind":"removed","from":"s","to":null,"ts":"2026-12-05T20:42:34.366Z"}
 {"domain":"ovbport.ru","rank":77563,"field":"dmarc.aspf","kind":"removed","from":"s","to":null,"ts":"2026-12-05T20:42:34.366Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-05T23:09:28.157Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-05T23:09:28.157Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-05T23:09:28.157Z"}

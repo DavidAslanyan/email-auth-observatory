@@ -2,15 +2,15 @@
   "date": "2026-12-06",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00615,
+  "unknownRate": 0.00617,
   "degraded": false,
   "totals": {
     "spf": {
       "present": 71192,
       "allQualifier": {
-        "-all": 32045,
+        "-all": 32043,
         "~all": 35597,
-        "?all": 1490,
+        "?all": 1491,
         "+all": 24
       },
       "exceedsLookupLimit": 57
@@ -18,9 +18,9 @@
     "dmarc": {
       "present": 59966,
       "p": {
-        "none": 20978,
+        "none": 20979,
         "quarantine": 17034,
-        "reject": 21855
+        "reject": 21854
       },
       "pctBelow100": 1871
     },
@@ -57,9 +57,9 @@
         "spf": {
           "present": 32010,
           "allQualifier": {
-            "-all": 13688,
+            "-all": 13687,
             "~all": 17032,
-            "?all": 560,
+            "?all": 561,
             "+all": 7
           },
           "exceedsLookupLimit": 24
@@ -67,9 +67,9 @@
         "dmarc": {
           "present": 27434,
           "p": {
-            "none": 9087,
+            "none": 9088,
             "quarantine": 7832,
-            "reject": 10485
+            "reject": 10484
           },
           "pctBelow100": 857
         },
@@ -95,7 +95,7 @@
           "unknown": 101
         },
         "mx": {
-          "present": 32854,
+          "present": 32855,
           "isNullMx": 148
         }
       }
@@ -153,7 +153,7 @@
           "present": 3668,
           "allQualifier": {
             "-all": 1680,
-            "~all": 1752,
+            "~all": 1751,
             "?all": 122,
             "+all": 1
           },
@@ -176,7 +176,7 @@
         "mtaSts": {
           "present": 74,
           "mode": {
-            "enforce": 35,
+            "enforce": 36,
             "testing": 27
           }
         },
@@ -363,7 +363,7 @@
           "present": 29,
           "mode": {
             "testing": 19,
-            "enforce": 6
+            "enforce": 5
           }
         },
         "tlsRpt": {
@@ -3591,7 +3591,7 @@
           "signed": 6
         },
         "mx": {
-          "present": 66,
+          "present": 65,
           "isNullMx": 1
         }
       }
@@ -6031,8 +6031,8 @@
         "spf": {
           "present": 267,
           "allQualifier": {
-            "-all": 111,
-            "~all": 147,
+            "-all": 110,
+            "~all": 148,
             "?all": 7,
             "+all": 1
           },
@@ -26376,21 +26376,21 @@
       "domainsObserved": 29203,
       "totals": {
         "spf": {
-          "present": 26122,
+          "present": 26121,
           "allQualifier": {
-            "-all": 11580,
-            "~all": 12873,
-            "?all": 751,
+            "-all": 11578,
+            "~all": 12872,
+            "?all": 752,
             "+all": 14
           },
           "exceedsLookupLimit": 12
         },
         "dmarc": {
-          "present": 18996,
+          "present": 18995,
           "p": {
-            "none": 8069,
-            "quarantine": 5399,
-            "reject": 5480
+            "none": 8070,
+            "quarantine": 5398,
+            "reject": 5479
           },
           "pctBelow100": 580
         },
@@ -26402,7 +26402,7 @@
         "mtaSts": {
           "present": 598,
           "mode": {
-            "enforce": 301,
+            "enforce": 302,
             "testing": 189,
             "none": 7
           }
@@ -26451,7 +26451,7 @@
           "present": 566,
           "mode": {
             "testing": 215,
-            "enforce": 285,
+            "enforce": 284,
             "none": 9
           }
         },
@@ -26472,21 +26472,21 @@
       "domainsObserved": 27130,
       "totals": {
         "spf": {
-          "present": 4370,
+          "present": 4371,
           "allQualifier": {
             "-all": 3232,
-            "~all": 975,
+            "~all": 976,
             "?all": 76,
             "+all": 1
           },
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 4205,
+          "present": 4206,
           "p": {
             "reject": 2904,
             "none": 850,
-            "quarantine": 439
+            "quarantine": 440
           },
           "pctBelow100": 38
         },
@@ -26523,8 +26523,8 @@
           "present": 18790,
           "allQualifier": {
             "~all": 12736,
-            "-all": 5423,
-            "?all": 371,
+            "-all": 5422,
+            "?all": 372,
             "+all": 6
           },
           "exceedsLookupLimit": 17
@@ -26617,8 +26617,8 @@
           "present": 3177,
           "allQualifier": {
             "~all": 1599,
-            "-all": 1499,
-            "?all": 31
+            "-all": 1500,
+            "?all": 30
           },
           "exceedsLookupLimit": 4
         },
@@ -27339,9 +27339,9 @@
         "spf": {
           "present": 63625,
           "allQualifier": {
-            "-all": 28174,
+            "-all": 28171,
             "~all": 32297,
-            "?all": 1341,
+            "?all": 1343,
             "+all": 21
           },
           "exceedsLookupLimit": 51
@@ -27349,8 +27349,8 @@
         "dmarc": {
           "present": 53157,
           "p": {
-            "none": 19346,
-            "reject": 18606,
+            "none": 19347,
+            "reject": 18605,
             "quarantine": 15117
           },
           "pctBelow100": 1699
@@ -27389,8 +27389,8 @@
           "present": 6804,
           "allQualifier": {
             "~all": 3026,
-            "-all": 3435,
-            "?all": 131,
+            "-all": 3436,
+            "?all": 130,
             "+all": 3
           },
           "exceedsLookupLimit": 6

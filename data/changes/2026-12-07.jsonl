@@ -230,3 +230,11 @@
 {"domain":"sha.go.ke","rank":91057,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-07T19:48:55.750Z"}
 {"domain":"sha.go.ke","rank":91057,"field":"dmarc.adkim","kind":"removed","from":"s","to":null,"ts":"2026-12-07T19:48:55.750Z"}
 {"domain":"sha.go.ke","rank":91057,"field":"dmarc.aspf","kind":"removed","from":"s","to":null,"ts":"2026-12-07T19:48:55.750Z"}
+{"domain":"virginm.net","rank":316,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"dmarc.present","kind":"modified","from":false,"to":true,"ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"dmarc.p","kind":"added","from":null,"to":"reject","ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"dmarc.sp","kind":"added","from":null,"to":"reject","ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"virginm.net","rank":316,"field":"mx.isNullMx","kind":"modified","from":false,"to":true,"ts":"2026-12-07T22:33:40.920Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-07T22:33:40.920Z"}

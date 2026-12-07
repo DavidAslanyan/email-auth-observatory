@@ -2,14 +2,14 @@
   "date": "2026-12-07",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00615,
+  "unknownRate": 0.00616,
   "degraded": false,
   "totals": {
     "spf": {
       "present": 71196,
       "allQualifier": {
-        "-all": 32047,
-        "~all": 35597,
+        "-all": 32049,
+        "~all": 35595,
         "?all": 1491,
         "+all": 23
       },
@@ -57,8 +57,8 @@
         "spf": {
           "present": 32013,
           "allQualifier": {
-            "-all": 13688,
-            "~all": 17034,
+            "-all": 13689,
+            "~all": 17033,
             "?all": 561,
             "+all": 7
           },
@@ -4560,8 +4560,8 @@
         "spf": {
           "present": 205,
           "allQualifier": {
-            "~all": 119,
-            "-all": 78,
+            "~all": 118,
+            "-all": 79,
             "?all": 2,
             "+all": 1
           },
@@ -26379,8 +26379,8 @@
         "spf": {
           "present": 26121,
           "allQualifier": {
-            "-all": 11580,
-            "~all": 12871,
+            "-all": 11581,
+            "~all": 12870,
             "?all": 752,
             "+all": 13
           },
@@ -26617,8 +26617,8 @@
         "spf": {
           "present": 3177,
           "allQualifier": {
-            "~all": 1600,
-            "-all": 1499,
+            "~all": 1599,
+            "-all": 1500,
             "?all": 30
           },
           "exceedsLookupLimit": 4
@@ -27341,8 +27341,8 @@
         "spf": {
           "present": 63628,
           "allQualifier": {
-            "-all": 28174,
-            "~all": 32297,
+            "-all": 28176,
+            "~all": 32295,
             "?all": 1343,
             "+all": 20
           },

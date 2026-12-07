@@ -55,3 +55,5 @@
 {"domain":"museumofflight.org","rank":62337,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-07T00:23:22.123Z"}
 {"domain":"quickresto.ru","rank":96271,"field":"dmarc.present","kind":"modified","from":true,"to":false,"ts":"2026-12-07T00:23:22.123Z"}
 {"domain":"quickresto.ru","rank":96271,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-12-07T00:23:22.123Z"}
+{"domain":"local10.com","rank":24606,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-07T02:41:33.954Z"}
+{"domain":"vncdn.vn","rank":97405,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-07T02:41:33.954Z"}

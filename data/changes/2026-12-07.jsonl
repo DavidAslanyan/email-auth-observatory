@@ -57,3 +57,6 @@
 {"domain":"quickresto.ru","rank":96271,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-12-07T00:23:22.123Z"}
 {"domain":"local10.com","rank":24606,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-07T02:41:33.954Z"}
 {"domain":"vncdn.vn","rank":97405,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-07T02:41:33.954Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-07T09:30:16.350Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-07T09:30:16.350Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-07T09:30:16.350Z"}

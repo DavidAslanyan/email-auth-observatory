@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00612,
+  "unknownRate": 0.00615,
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71211,
+      "present": 71214,
       "allQualifier": {
-        "-all": 32069,
-        "~all": 35593,
+        "-all": 32067,
+        "~all": 35597,
         "?all": 1491,
         "+all": 23
       },
       "exceedsLookupLimit": 56
     },
     "dmarc": {
-      "present": 59992,
+      "present": 60001,
       "p": {
-        "none": 20972,
-        "quarantine": 17056,
-        "reject": 21865
+        "none": 20973,
+        "quarantine": 17060,
+        "reject": 21869
       },
       "pctBelow100": 1872
     },
@@ -30,23 +30,23 @@
       "declined": 31
     },
     "mtaSts": {
-      "present": 2093,
+      "present": 2094,
       "mode": {
-        "testing": 799,
+        "testing": 800,
         "enforce": 959,
         "none": 25
       }
     },
     "tlsRpt": {
-      "present": 2517
+      "present": 2519
     },
     "dnssec": {
-      "unsigned": 91107,
-      "signed": 8662,
+      "unsigned": 91105,
+      "signed": 8664,
       "unknown": 231
     },
     "mx": {
-      "present": 72874,
+      "present": 72876,
       "isNullMx": 465
     }
   },
@@ -55,21 +55,21 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 32019,
+          "present": 32021,
           "allQualifier": {
-            "-all": 13702,
-            "~all": 17028,
+            "-all": 13703,
+            "~all": 17029,
             "?all": 560,
             "+all": 7
           },
           "exceedsLookupLimit": 23
         },
         "dmarc": {
-          "present": 27448,
+          "present": 27450,
           "p": {
             "none": 9085,
             "quarantine": 7847,
-            "reject": 10486
+            "reject": 10488
           },
           "pctBelow100": 857
         },
@@ -87,7 +87,7 @@
           }
         },
         "tlsRpt": {
-          "present": 1166
+          "present": 1167
         },
         "dnssec": {
           "unsigned": 42269,
@@ -106,8 +106,8 @@
         "spf": {
           "present": 1210,
           "allQualifier": {
-            "-all": 477,
-            "~all": 688,
+            "-all": 476,
+            "~all": 689,
             "?all": 26
           },
           "exceedsLookupLimit": 0
@@ -119,7 +119,7 @@
             "quarantine": 323,
             "none": 318
           },
-          "pctBelow100": 51
+          "pctBelow100": 50
         },
         "bimi": {
           "present": 80,
@@ -150,20 +150,20 @@
       "domainsObserved": 6357,
       "totals": {
         "spf": {
-          "present": 3672,
+          "present": 3673,
           "allQualifier": {
             "-all": 1684,
-            "~all": 1751,
+            "~all": 1752,
             "?all": 122,
             "+all": 1
           },
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 2673,
+          "present": 2674,
           "p": {
             "reject": 988,
-            "quarantine": 631,
+            "quarantine": 632,
             "none": 1045
           },
           "pctBelow100": 81
@@ -200,20 +200,20 @@
         "spf": {
           "present": 695,
           "allQualifier": {
-            "-all": 497,
-            "~all": 179,
+            "-all": 496,
+            "~all": 180,
             "?all": 3
           },
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 340,
+          "present": 341,
           "p": {
-            "none": 133,
+            "none": 134,
             "reject": 103,
             "quarantine": 98
           },
-          "pctBelow100": 2
+          "pctBelow100": 3
         },
         "bimi": {
           "present": 3,
@@ -233,7 +233,7 @@
           "unknown": 7
         },
         "mx": {
-          "present": 762,
+          "present": 763,
           "isNullMx": 0
         }
       }
@@ -244,8 +244,8 @@
         "spf": {
           "present": 3521,
           "allQualifier": {
-            "-all": 1463,
-            "~all": 1840,
+            "-all": 1464,
+            "~all": 1839,
             "?all": 102,
             "+all": 3
           },
@@ -254,9 +254,9 @@
         "dmarc": {
           "present": 3009,
           "p": {
-            "reject": 991,
+            "reject": 992,
             "none": 1135,
-            "quarantine": 881
+            "quarantine": 880
           },
           "pctBelow100": 85
         },
@@ -439,10 +439,10 @@
           "exceedsLookupLimit": 1
         },
         "dmarc": {
-          "present": 1610,
+          "present": 1611,
           "p": {
             "quarantine": 452,
-            "reject": 510,
+            "reject": 511,
             "none": 646
           },
           "pctBelow100": 50
@@ -673,8 +673,8 @@
         "dmarc": {
           "present": 1353,
           "p": {
-            "quarantine": 254,
-            "none": 882,
+            "quarantine": 255,
+            "none": 881,
             "reject": 214
           },
           "pctBelow100": 35
@@ -804,7 +804,7 @@
         "spf": {
           "present": 528,
           "allQualifier": {
-            "-all": 268,
+            "-all": 267,
             "~all": 225,
             "?all": 10
           },
@@ -858,11 +858,11 @@
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 1101,
+          "present": 1102,
           "p": {
             "quarantine": 374,
             "reject": 308,
-            "none": 416
+            "none": 417
           },
           "pctBelow100": 46
         },
@@ -872,14 +872,14 @@
           "declined": 0
         },
         "mtaSts": {
-          "present": 19,
+          "present": 20,
           "mode": {
-            "testing": 5,
+            "testing": 6,
             "enforce": 9
           }
         },
         "tlsRpt": {
-          "present": 22
+          "present": 23
         },
         "dnssec": {
           "unsigned": 1140,
@@ -1093,10 +1093,10 @@
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 692,
+          "present": 694,
           "p": {
             "quarantine": 206,
-            "none": 306,
+            "none": 308,
             "reject": 180
           },
           "pctBelow100": 19
@@ -2043,9 +2043,9 @@
         "dmarc": {
           "present": 182,
           "p": {
-            "none": 63,
+            "none": 62,
             "reject": 71,
-            "quarantine": 48
+            "quarantine": 49
           },
           "pctBelow100": 1
         },
@@ -2573,8 +2573,8 @@
         "dmarc": {
           "present": 88,
           "p": {
-            "reject": 30,
-            "none": 41,
+            "reject": 31,
+            "none": 40,
             "quarantine": 17
           },
           "pctBelow100": 0
@@ -2654,8 +2654,8 @@
         "spf": {
           "present": 140,
           "allQualifier": {
-            "~all": 74,
-            "-all": 63,
+            "~all": 75,
+            "-all": 62,
             "?all": 1
           },
           "exceedsLookupLimit": 0
@@ -2690,7 +2690,7 @@
           "unknown": 1
         },
         "mx": {
-          "present": 131,
+          "present": 132,
           "isNullMx": 1
         }
       }
@@ -3331,8 +3331,8 @@
           "present": 11
         },
         "dnssec": {
-          "unsigned": 219,
-          "signed": 19
+          "unsigned": 218,
+          "signed": 20
         },
         "mx": {
           "present": 212,
@@ -3735,8 +3735,8 @@
         "dmarc": {
           "present": 124,
           "p": {
-            "quarantine": 53,
-            "none": 37,
+            "quarantine": 54,
+            "none": 36,
             "reject": 34
           },
           "pctBelow100": 15
@@ -4265,11 +4265,11 @@
           "exceedsLookupLimit": 0
         },
         "dmarc": {
-          "present": 234,
+          "present": 235,
           "p": {
             "quarantine": 80,
             "reject": 98,
-            "none": 56
+            "none": 57
           },
           "pctBelow100": 6
         },
@@ -5006,8 +5006,8 @@
           "present": 237,
           "p": {
             "none": 101,
-            "reject": 60,
-            "quarantine": 76
+            "reject": 59,
+            "quarantine": 77
           },
           "pctBelow100": 13
         },
@@ -5114,8 +5114,8 @@
           "present": 1
         },
         "dnssec": {
-          "unsigned": 45,
-          "signed": 8
+          "unsigned": 44,
+          "signed": 9
         },
         "mx": {
           "present": 38,
@@ -26374,26 +26374,26 @@
   },
   "byMxProvider": {
     "self-hosted": {
-      "domainsObserved": 29200,
+      "domainsObserved": 29201,
       "totals": {
         "spf": {
-          "present": 26124,
+          "present": 26125,
           "allQualifier": {
             "-all": 11586,
-            "~all": 12871,
+            "~all": 12872,
             "?all": 751,
             "+all": 13
           },
           "exceedsLookupLimit": 12
         },
         "dmarc": {
-          "present": 19005,
+          "present": 19008,
           "p": {
             "none": 8071,
-            "quarantine": 5403,
-            "reject": 5483
+            "quarantine": 5404,
+            "reject": 5485
           },
-          "pctBelow100": 580
+          "pctBelow100": 581
         },
         "bimi": {
           "present": 1079,
@@ -26412,22 +26412,22 @@
           "present": 722
         },
         "dnssec": {
-          "unsigned": 26427,
+          "unsigned": 26428,
           "signed": 2773
         },
         "mx": {
-          "present": 29200,
+          "present": 29201,
           "isNullMx": 0
         }
       }
     },
     "microsoft": {
-      "domainsObserved": 13090,
+      "domainsObserved": 13091,
       "totals": {
         "spf": {
-          "present": 12986,
+          "present": 12988,
           "allQualifier": {
-            "-all": 8425,
+            "-all": 8427,
             "~all": 4260,
             "?all": 76,
             "+all": 1
@@ -26435,11 +26435,11 @@
           "exceedsLookupLimit": 16
         },
         "dmarc": {
-          "present": 11885,
+          "present": 11888,
           "p": {
             "reject": 4233,
-            "none": 3707,
-            "quarantine": 3935
+            "none": 3708,
+            "quarantine": 3937
           },
           "pctBelow100": 313
         },
@@ -26461,21 +26461,21 @@
         },
         "dnssec": {
           "unsigned": 11619,
-          "signed": 1471
+          "signed": 1472
         },
         "mx": {
-          "present": 13090,
+          "present": 13091,
           "isNullMx": 0
         }
       }
     },
     "none": {
-      "domainsObserved": 27127,
+      "domainsObserved": 27125,
       "totals": {
         "spf": {
-          "present": 4376,
+          "present": 4374,
           "allQualifier": {
-            "-all": 3237,
+            "-all": 3234,
             "~all": 976,
             "?all": 76,
             "+all": 1
@@ -26485,8 +26485,8 @@
         "dmarc": {
           "present": 4213,
           "p": {
-            "reject": 2908,
-            "none": 853,
+            "reject": 2907,
+            "none": 854,
             "quarantine": 440
           },
           "pctBelow100": 38
@@ -26507,8 +26507,8 @@
           "present": 13
         },
         "dnssec": {
-          "unsigned": 25409,
-          "signed": 1487,
+          "unsigned": 25406,
+          "signed": 1488,
           "unknown": 231
         },
         "mx": {
@@ -26518,26 +26518,26 @@
       }
     },
     "google": {
-      "domainsObserved": 20616,
+      "domainsObserved": 20617,
       "totals": {
         "spf": {
-          "present": 18795,
+          "present": 18798,
           "allQualifier": {
-            "~all": 12736,
-            "-all": 5426,
+            "~all": 12740,
+            "-all": 5425,
             "?all": 372,
             "+all": 6
           },
           "exceedsLookupLimit": 17
         },
         "dmarc": {
-          "present": 17230,
+          "present": 17234,
           "p": {
             "none": 6213,
-            "quarantine": 5426,
-            "reject": 5574
+            "quarantine": 5428,
+            "reject": 5576
           },
-          "pctBelow100": 801
+          "pctBelow100": 800
         },
         "bimi": {
           "present": 2148,
@@ -26545,22 +26545,22 @@
           "declined": 14
         },
         "mtaSts": {
-          "present": 732,
+          "present": 733,
           "mode": {
             "enforce": 299,
-            "testing": 300,
+            "testing": 301,
             "none": 5
           }
         },
         "tlsRpt": {
-          "present": 796
+          "present": 797
         },
         "dnssec": {
-          "unsigned": 18521,
+          "unsigned": 18522,
           "signed": 2095
         },
         "mx": {
-          "present": 20616,
+          "present": 20617,
           "isNullMx": 0
         }
       }
@@ -26617,8 +26617,8 @@
         "spf": {
           "present": 3177,
           "allQualifier": {
-            "~all": 1599,
-            "-all": 1502,
+            "~all": 1600,
+            "-all": 1501,
             "?all": 29
           },
           "exceedsLookupLimit": 4
@@ -26626,9 +26626,9 @@
         "dmarc": {
           "present": 3119,
           "p": {
-            "quarantine": 528,
+            "quarantine": 529,
             "reject": 2005,
-            "none": 585
+            "none": 584
           },
           "pctBelow100": 40
         },
@@ -26754,8 +26754,8 @@
         "spf": {
           "present": 547,
           "allQualifier": {
-            "-all": 70,
-            "~all": 466,
+            "-all": 71,
+            "~all": 465,
             "?all": 2
           },
           "exceedsLookupLimit": 0
@@ -26829,7 +26829,7 @@
           }
         },
         "tlsRpt": {
-          "present": 98
+          "present": 99
         },
         "dnssec": {
           "unsigned": 1348,
@@ -26979,21 +26979,21 @@
       }
     },
     "barracuda": {
-      "domainsObserved": 298,
+      "domainsObserved": 297,
       "totals": {
         "spf": {
-          "present": 295,
+          "present": 294,
           "allQualifier": {
             "-all": 158,
-            "~all": 127,
+            "~all": 126,
             "?all": 3
           },
           "exceedsLookupLimit": 2
         },
         "dmarc": {
-          "present": 277,
+          "present": 276,
           "p": {
-            "quarantine": 100,
+            "quarantine": 99,
             "none": 95,
             "reject": 81
           },
@@ -27015,11 +27015,11 @@
           "present": 13
         },
         "dnssec": {
-          "unsigned": 277,
+          "unsigned": 276,
           "signed": 21
         },
         "mx": {
-          "present": 298,
+          "present": 297,
           "isNullMx": 0
         }
       }
@@ -27127,8 +27127,8 @@
         "dmarc": {
           "present": 255,
           "p": {
-            "quarantine": 140,
-            "reject": 47,
+            "quarantine": 139,
+            "reject": 48,
             "none": 68
           },
           "pctBelow100": 2
@@ -27339,21 +27339,21 @@
       "domainsObserved": 90000,
       "totals": {
         "spf": {
-          "present": 63639,
+          "present": 63641,
           "allQualifier": {
-            "-all": 28190,
-            "~all": 32295,
+            "-all": 28188,
+            "~all": 32298,
             "?all": 1343,
             "+all": 20
           },
           "exceedsLookupLimit": 50
         },
         "dmarc": {
-          "present": 53183,
+          "present": 53191,
           "p": {
             "none": 19342,
-            "reject": 18615,
-            "quarantine": 15138
+            "reject": 18619,
+            "quarantine": 15142
           },
           "pctBelow100": 1701
         },
@@ -27363,23 +27363,23 @@
           "declined": 19
         },
         "mtaSts": {
-          "present": 1806,
+          "present": 1807,
           "mode": {
             "enforce": 812,
-            "testing": 689,
+            "testing": 690,
             "none": 21
           }
         },
         "tlsRpt": {
-          "present": 2188
+          "present": 2189
         },
         "dnssec": {
-          "unsigned": 82186,
-          "signed": 7591,
+          "unsigned": 82184,
+          "signed": 7593,
           "unknown": 223
         },
         "mx": {
-          "present": 65566,
+          "present": 65569,
           "isNullMx": 370
         }
       }
@@ -27388,9 +27388,9 @@
       "domainsObserved": 9000,
       "totals": {
         "spf": {
-          "present": 6807,
+          "present": 6808,
           "allQualifier": {
-            "~all": 3024,
+            "~all": 3025,
             "-all": 3441,
             "?all": 130,
             "+all": 3
@@ -27398,11 +27398,11 @@
           "exceedsLookupLimit": 6
         },
         "dmarc": {
-          "present": 6081,
+          "present": 6082,
           "p": {
             "reject": 2805,
             "quarantine": 1751,
-            "none": 1515
+            "none": 1516
           },
           "pctBelow100": 162
         },
@@ -27420,7 +27420,7 @@
           }
         },
         "tlsRpt": {
-          "present": 287
+          "present": 288
         },
         "dnssec": {
           "unsigned": 8026,
@@ -27428,7 +27428,7 @@
           "unknown": 8
         },
         "mx": {
-          "present": 6604,
+          "present": 6603,
           "isNullMx": 84
         }
       }

@@ -73,3 +73,6 @@
 {"domain":"cgmood.com","rank":71833,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-08T06:08:51.001Z"}
 {"domain":"7plus.com.au","rank":82075,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-08T06:08:51.001Z"}
 {"domain":"7plus.com.au","rank":82075,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-08T06:08:51.001Z"}
+{"domain":"zstaticcdn.com","rank":5280,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-08T07:10:17.599Z"}
+{"domain":"zstaticcdn.com","rank":5280,"field":"mx.provider","kind":"added","from":null,"to":"self-hosted","ts":"2026-12-08T07:10:17.599Z"}
+{"domain":"annauniv.edu","rank":96415,"field":"dmarc.p","kind":"modified","from":"none","to":"reject","ts":"2026-12-08T07:10:17.599Z"}

@@ -665,3 +665,7 @@
 {"domain":"brzozowiak.pl","rank":87814,"field":"dmarc.adkim","kind":"added","from":null,"to":"s","ts":"2026-12-08T21:23:24.924Z"}
 {"domain":"sonicyouth.com","rank":91271,"field":"dmarc.present","kind":"modified","from":true,"to":false,"ts":"2026-12-08T21:23:24.924Z"}
 {"domain":"sonicyouth.com","rank":91271,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-12-08T21:23:24.924Z"}
+{"domain":"hostsevenplus.com","rank":33594,"field":"dmarc.pct","kind":"added","from":null,"to":100,"ts":"2026-12-08T23:38:33.621Z"}
+{"domain":"theserverindia.com","rank":46121,"field":"dmarc.present","kind":"modified","from":false,"to":true,"ts":"2026-12-08T23:38:33.621Z"}
+{"domain":"theserverindia.com","rank":46121,"field":"dmarc.p","kind":"added","from":null,"to":"none","ts":"2026-12-08T23:38:33.621Z"}
+{"domain":"theserverindia.com","rank":46121,"field":"mx.provider","kind":"added","from":null,"to":"self-hosted","ts":"2026-12-08T23:38:33.621Z"}

@@ -2,3 +2,12 @@
 {"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-11T02:23:14.178Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-11T02:23:14.178Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-11T02:23:14.178Z"}
+{"domain":"ack.de","rank":186,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"ack.de","rank":186,"field":"spf.allQualifier","kind":"added","from":null,"to":"~","ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"ack.de","rank":186,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"ack.de","rank":186,"field":"dmarc.present","kind":"modified","from":false,"to":true,"ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"ack.de","rank":186,"field":"dmarc.p","kind":"added","from":null,"to":"none","ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"ack.de","rank":186,"field":"mx.provider","kind":"added","from":null,"to":"google","ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-11T16:07:10.022Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-11T16:07:10.022Z"}

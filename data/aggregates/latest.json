@@ -41,8 +41,8 @@
       "present": 2533
     },
     "dnssec": {
-      "unsigned": 91074,
-      "signed": 8696,
+      "unsigned": 91075,
+      "signed": 8695,
       "unknown": 230
     },
     "mx": {
@@ -90,8 +90,8 @@
           "present": 1174
         },
         "dnssec": {
-          "unsigned": 42254,
-          "signed": 3241,
+          "unsigned": 42255,
+          "signed": 3240,
           "unknown": 101
         },
         "mx": {
@@ -26651,8 +26651,8 @@
           "present": 98
         },
         "dnssec": {
-          "unsigned": 2926,
-          "signed": 312
+          "unsigned": 2927,
+          "signed": 311
         },
         "mx": {
           "present": 3238,
@@ -27328,8 +27328,8 @@
           "present": 42
         },
         "dnssec": {
-          "unsigned": 894,
-          "signed": 106
+          "unsigned": 895,
+          "signed": 105
         },
         "mx": {
           "present": 703,

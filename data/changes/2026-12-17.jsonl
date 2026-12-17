@@ -141,3 +141,4 @@
 {"domain":"ad-tech.ru","rank":796,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-12-17T06:54:38.406Z"}
 {"domain":"ad-tech.ru","rank":796,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-17T06:54:38.406Z"}
 {"domain":"ad-tech.ru","rank":796,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-17T06:54:38.406Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-17T15:39:35.442Z"}

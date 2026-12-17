@@ -33,7 +33,7 @@
       "present": 2106,
       "mode": {
         "testing": 806,
-        "enforce": 957,
+        "enforce": 955,
         "none": 25
       }
     },
@@ -82,7 +82,7 @@
           "present": 1004,
           "mode": {
             "testing": 412,
-            "enforce": 429,
+            "enforce": 428,
             "none": 16
           }
         },
@@ -176,8 +176,8 @@
         "mtaSts": {
           "present": 74,
           "mode": {
-            "enforce": 36,
-            "testing": 28
+            "testing": 28,
+            "enforce": 35
           }
         },
         "tlsRpt": {
@@ -26405,7 +26405,7 @@
         "mtaSts": {
           "present": 598,
           "mode": {
-            "enforce": 301,
+            "enforce": 300,
             "testing": 193,
             "none": 7
           }
@@ -26826,7 +26826,7 @@
           "present": 67,
           "mode": {
             "testing": 35,
-            "enforce": 23,
+            "enforce": 22,
             "none": 1
           }
         },
@@ -27321,7 +27321,7 @@
           "present": 32,
           "mode": {
             "testing": 12,
-            "enforce": 18
+            "enforce": 16
           }
         },
         "tlsRpt": {

@@ -115,3 +115,10 @@
 {"domain":"dut.ac.za","rank":94780,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-21T05:50:21.825Z"}
 {"domain":"bluebuffalo.com","rank":95361,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-12-21T05:50:21.825Z"}
 {"domain":"bluebuffalo.com","rank":95361,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-21T05:50:21.825Z"}
+{"domain":"comcast.net","rank":216,"field":"mtaSts.mode","kind":"added","from":null,"to":"enforce","ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"stackadapt.com","rank":659,"field":"mtaSts.mode","kind":"added","from":null,"to":"enforce","ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"deloitte.com","rank":914,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-21T06:56:34.818Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-21T06:56:34.818Z"}

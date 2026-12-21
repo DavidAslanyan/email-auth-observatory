@@ -351,3 +351,8 @@
 {"domain":"kinogo.is","rank":68346,"field":"dmarc.aspf","kind":"removed","from":"r","to":null,"ts":"2026-12-21T15:39:46.479Z"}
 {"domain":"kinogo.is","rank":68346,"field":"mx.provider","kind":"added","from":null,"to":"self-hosted","ts":"2026-12-21T15:39:46.479Z"}
 {"domain":"enitel.net.ni","rank":79176,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-21T15:39:46.479Z"}
+{"domain":"magnit.ru","rank":708,"field":"dmarc.pct","kind":"modified","from":25,"to":50,"ts":"2026-12-21T18:40:58.068Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-21T18:40:58.068Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-21T18:40:58.068Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-21T18:40:58.068Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-21T18:40:58.068Z"}

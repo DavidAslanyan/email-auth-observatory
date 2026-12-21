@@ -589,3 +589,4 @@
 {"domain":"grodno.by","rank":98262,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-21T18:58:15.543Z"}
 {"domain":"grodno.by","rank":98262,"field":"dmarc.adkim","kind":"removed","from":"s","to":null,"ts":"2026-12-21T18:58:15.543Z"}
 {"domain":"grodno.by","rank":98262,"field":"dmarc.aspf","kind":"removed","from":"s","to":null,"ts":"2026-12-21T18:58:15.543Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-12-21T23:31:42.610Z"}

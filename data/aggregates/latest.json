@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00624,
+  "unknownRate": 0.00623,
   "degraded": false,
   "totals": {
     "spf": {
@@ -32,8 +32,8 @@
     "mtaSts": {
       "present": 2121,
       "mode": {
-        "testing": 810,
-        "enforce": 954,
+        "testing": 811,
+        "enforce": 955,
         "none": 23
       }
     },
@@ -41,8 +41,8 @@
       "present": 2552
     },
     "dnssec": {
-      "unsigned": 91048,
-      "signed": 8724,
+      "unsigned": 91049,
+      "signed": 8723,
       "unknown": 228
     },
     "mx": {
@@ -81,8 +81,8 @@
         "mtaSts": {
           "present": 1012,
           "mode": {
-            "testing": 417,
-            "enforce": 427,
+            "testing": 418,
+            "enforce": 428,
             "none": 14
           }
         },
@@ -90,8 +90,8 @@
           "present": 1184
         },
         "dnssec": {
-          "unsigned": 42244,
-          "signed": 3251,
+          "unsigned": 42245,
+          "signed": 3250,
           "unknown": 101
         },
         "mx": {
@@ -26400,7 +26400,7 @@
           "present": 605,
           "mode": {
             "enforce": 300,
-            "testing": 197,
+            "testing": 198,
             "none": 5
           }
         },
@@ -26645,8 +26645,8 @@
           "present": 100
         },
         "dnssec": {
-          "unsigned": 2926,
-          "signed": 315
+          "unsigned": 2927,
+          "signed": 314
         },
         "mx": {
           "present": 3241,
@@ -26820,7 +26820,7 @@
           "present": 67,
           "mode": {
             "testing": 35,
-            "enforce": 22,
+            "enforce": 23,
             "none": 1
           }
         },
@@ -27314,16 +27314,16 @@
         "mtaSts": {
           "present": 33,
           "mode": {
-            "testing": 12,
-            "enforce": 17
+            "testing": 13,
+            "enforce": 18
           }
         },
         "tlsRpt": {
           "present": 43
         },
         "dnssec": {
-          "unsigned": 893,
-          "signed": 107
+          "unsigned": 894,
+          "signed": 106
         },
         "mx": {
           "present": 703,

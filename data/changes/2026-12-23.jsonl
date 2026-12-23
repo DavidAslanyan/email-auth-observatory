@@ -359,3 +359,5 @@
 {"domain":"mu.edu.tr","rank":89465,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-23T19:09:36.453Z"}
 {"domain":"calltouch.net","rank":97998,"field":"dmarc.present","kind":"modified","from":true,"to":false,"ts":"2026-12-23T19:09:36.453Z"}
 {"domain":"calltouch.net","rank":97998,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-12-23T19:09:36.453Z"}
+{"domain":"my7v.com","rank":36389,"field":"spf.allQualifier","kind":"modified","from":"-","to":"~","ts":"2026-12-23T20:44:47.141Z"}
+{"domain":"triboon.net","rank":64487,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-23T20:44:47.141Z"}

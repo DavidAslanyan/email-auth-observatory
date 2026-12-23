@@ -216,3 +216,8 @@
 {"domain":"nagaland.gov.in","rank":95091,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-12-23T10:15:13.934Z"}
 {"domain":"nagaland.gov.in","rank":95091,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-23T10:15:13.934Z"}
 {"domain":"nagaland.gov.in","rank":95091,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-23T10:15:13.934Z"}
+{"domain":"stackadapt.com","rank":659,"field":"mtaSts.mode","kind":"removed","from":"enforce","to":null,"ts":"2026-12-23T16:21:05.249Z"}
+{"domain":"sophos.com","rank":723,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-23T16:21:05.249Z"}
+{"domain":"sophos.com","rank":723,"field":"dmarc.adkim","kind":"added","from":null,"to":"r","ts":"2026-12-23T16:21:05.249Z"}
+{"domain":"sophos.com","rank":723,"field":"dmarc.aspf","kind":"added","from":null,"to":"r","ts":"2026-12-23T16:21:05.249Z"}
+{"domain":"sophos.com","rank":723,"field":"mtaSts.mode","kind":"removed","from":"testing","to":null,"ts":"2026-12-23T16:21:05.249Z"}

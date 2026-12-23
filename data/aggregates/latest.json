@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00622,
+  "unknownRate": 0.00623,
   "degraded": false,
   "totals": {
     "spf": {
@@ -32,8 +32,8 @@
     "mtaSts": {
       "present": 2120,
       "mode": {
-        "testing": 809,
-        "enforce": 955,
+        "testing": 808,
+        "enforce": 954,
         "none": 23
       }
     },
@@ -81,8 +81,8 @@
         "mtaSts": {
           "present": 1012,
           "mode": {
-            "testing": 416,
-            "enforce": 429,
+            "testing": 415,
+            "enforce": 428,
             "none": 14
           }
         },
@@ -26402,7 +26402,7 @@
           "present": 605,
           "mode": {
             "enforce": 301,
-            "testing": 196,
+            "testing": 195,
             "none": 5
           }
         },
@@ -26822,7 +26822,7 @@
           "present": 67,
           "mode": {
             "testing": 35,
-            "enforce": 23,
+            "enforce": 22,
             "none": 1
           }
         },
@@ -27316,8 +27316,8 @@
         "mtaSts": {
           "present": 33,
           "mode": {
-            "testing": 13,
-            "enforce": 18
+            "testing": 12,
+            "enforce": 17
           }
         },
         "tlsRpt": {

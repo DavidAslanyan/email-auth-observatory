@@ -57,8 +57,8 @@
         "spf": {
           "present": 32067,
           "allQualifier": {
-            "-all": 13722,
-            "~all": 17059,
+            "-all": 13721,
+            "~all": 17060,
             "?all": 557,
             "+all": 7
           },
@@ -152,8 +152,8 @@
         "spf": {
           "present": 3681,
           "allQualifier": {
-            "-all": 1694,
-            "~all": 1752,
+            "-all": 1695,
+            "~all": 1751,
             "?all": 122,
             "+all": 1
           },
@@ -26375,8 +26375,8 @@
         "spf": {
           "present": 26138,
           "allQualifier": {
-            "-all": 11601,
-            "~all": 12869,
+            "-all": 11602,
+            "~all": 12868,
             "?all": 748,
             "+all": 14
           },
@@ -26750,8 +26750,8 @@
         "spf": {
           "present": 548,
           "allQualifier": {
-            "-all": 73,
-            "~all": 465,
+            "-all": 72,
+            "~all": 466,
             "?all": 2
           },
           "exceedsLookupLimit": 0

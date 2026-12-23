@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
   "unknownRate": 0.00619,
@@ -30,15 +30,15 @@
       "declined": 31
     },
     "mtaSts": {
-      "present": 2116,
+      "present": 2117,
       "mode": {
-        "testing": 805,
+        "testing": 806,
         "enforce": 956,
         "none": 23
       }
     },
     "tlsRpt": {
-      "present": 2545
+      "present": 2546
     },
     "dnssec": {
       "unsigned": 91057,
@@ -79,15 +79,15 @@
           "declined": 23
         },
         "mtaSts": {
-          "present": 1010,
+          "present": 1011,
           "mode": {
-            "testing": 414,
+            "testing": 415,
             "enforce": 429,
             "none": 14
           }
         },
         "tlsRpt": {
-          "present": 1181
+          "present": 1182
         },
         "dnssec": {
           "unsigned": 42248,
@@ -26544,15 +26544,15 @@
           "declined": 14
         },
         "mtaSts": {
-          "present": 739,
+          "present": 740,
           "mode": {
             "enforce": 301,
-            "testing": 301,
+            "testing": 302,
             "none": 5
           }
         },
         "tlsRpt": {
-          "present": 803
+          "present": 804
         },
         "dnssec": {
           "unsigned": 18498,
@@ -27315,14 +27315,14 @@
           "declined": 3
         },
         "mtaSts": {
-          "present": 32,
+          "present": 33,
           "mode": {
-            "testing": 12,
+            "testing": 13,
             "enforce": 18
           }
         },
         "tlsRpt": {
-          "present": 42
+          "present": 43
         },
         "dnssec": {
           "unsigned": 893,

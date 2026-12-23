@@ -361,3 +361,6 @@
 {"domain":"calltouch.net","rank":97998,"field":"dmarc.p","kind":"removed","from":"none","to":null,"ts":"2026-12-23T19:09:36.453Z"}
 {"domain":"my7v.com","rank":36389,"field":"spf.allQualifier","kind":"modified","from":"-","to":"~","ts":"2026-12-23T20:44:47.141Z"}
 {"domain":"triboon.net","rank":64487,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-23T20:44:47.141Z"}
+{"domain":"stackadapt.com","rank":659,"field":"mtaSts.mode","kind":"added","from":null,"to":"enforce","ts":"2026-12-23T21:54:17.216Z"}
+{"domain":"sophos.com","rank":723,"field":"mtaSts.mode","kind":"added","from":null,"to":"testing","ts":"2026-12-23T21:54:17.216Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-23T21:54:17.216Z"}

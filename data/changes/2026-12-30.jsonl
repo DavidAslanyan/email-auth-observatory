@@ -169,3 +169,17 @@
 {"domain":"winvest.com","rank":89782,"field":"tlsRpt.present","kind":"modified","from":true,"to":false,"ts":"2026-12-30T21:27:12.370Z"}
 {"domain":"winvest.com","rank":89782,"field":"mx.provider","kind":"removed","from":"google","to":null,"ts":"2026-12-30T21:27:12.370Z"}
 {"domain":"winvest.com","rank":89782,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-30T21:27:12.370Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"dmarc.present","kind":"modified","from":false,"to":true,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"dmarc.p","kind":"added","from":null,"to":"reject","ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"mcdvoice.com","rank":9448,"field":"mx.isNullMx","kind":"modified","from":false,"to":true,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"xiami.com","rank":63737,"field":"spf.allQualifier","kind":"modified","from":"~","to":"-","ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"rospotrebnadzor.ru","rank":11638,"field":"dmarc.p","kind":"modified","from":"none","to":"quarantine","ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"rospotrebnadzor.ru","rank":11638,"field":"dmarc.adkim","kind":"removed","from":"s","to":null,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"rospotrebnadzor.ru","rank":11638,"field":"dmarc.aspf","kind":"removed","from":"s","to":null,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"circlenetworkbd.com","rank":95658,"field":"dmarc.present","kind":"modified","from":true,"to":false,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"circlenetworkbd.com","rank":95658,"field":"dmarc.p","kind":"removed","from":"quarantine","to":null,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"circlenetworkbd.com","rank":95658,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-30T23:46:34.319Z"}
+{"domain":"circlenetworkbd.com","rank":95658,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-30T23:46:34.319Z"}

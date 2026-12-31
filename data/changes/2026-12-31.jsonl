@@ -1380,3 +1380,7 @@
 {"domain":"haudi.top","rank":97293,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-31T21:25:55.653Z"}
 {"domain":"haudi.top","rank":97293,"field":"mx.provider","kind":"removed","from":"tencent","to":null,"ts":"2026-12-31T21:25:55.653Z"}
 {"domain":"tickets-center.com","rank":98895,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-31T21:25:55.653Z"}
+{"domain":"anthropic.com","rank":613,"field":"dmarc.aspf","kind":"added","from":null,"to":"s","ts":"2026-12-31T22:37:45.509Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-31T22:37:45.509Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2026-12-31T22:37:45.509Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-31T22:37:45.509Z"}

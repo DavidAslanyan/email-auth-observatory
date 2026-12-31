@@ -1,6 +1,6 @@
 {
   "shard": "tier1",
-  "crawledAt": "2026-12-31T17:00:26.170Z",
+  "crawledAt": "2026-12-31T22:37:45.509Z",
   "domains": 1000,
   "listId": "N2Q8W",
   "resolver": "doh-cloudflare"

@@ -497,3 +497,11 @@
 {"domain":"ontariocourts.ca","rank":89929,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2026-12-31T06:40:23.370Z"}
 {"domain":"ontariocourts.ca","rank":89929,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2026-12-31T06:40:23.370Z"}
 {"domain":"ontariocourts.ca","rank":89929,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2026-12-31T06:40:23.370Z"}
+{"domain":"taboola.com","rank":201,"field":"mtaSts.mode","kind":"modified","from":"testing","to":"enforce","ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"stanford.edu","rank":362,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"blackhub.team","rank":703,"field":"dmarc.present","kind":"modified","from":false,"to":true,"ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"blackhub.team","rank":703,"field":"dmarc.p","kind":"added","from":null,"to":"none","ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"magnit.ru","rank":708,"field":"dmarc.pct","kind":"modified","from":50,"to":100,"ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"supertms.com","rank":549,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2026-12-31T07:44:11.419Z"}
+{"domain":"it.com","rank":826,"field":"dmarc.pct","kind":"removed","from":100,"to":null,"ts":"2026-12-31T07:44:11.419Z"}

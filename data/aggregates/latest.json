@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00618,
+  "unknownRate": 0.00619,
   "degraded": false,
   "totals": {
     "spf": {

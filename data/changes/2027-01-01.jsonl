@@ -254,3 +254,7 @@
 {"domain":"t-1.org","rank":98191,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2027-01-01T21:43:20.016Z"}
 {"domain":"t-1.org","rank":98191,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2027-01-01T21:43:20.016Z"}
 {"domain":"t-1.org","rank":98191,"field":"mx.provider","kind":"removed","from":"self-hosted","to":null,"ts":"2027-01-01T21:43:20.016Z"}
+{"domain":"mail.ru","rank":12,"field":"mtaSts.mode","kind":"added","from":null,"to":"testing","ts":"2027-01-01T22:40:33.597Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2027-01-01T22:40:33.597Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2027-01-01T22:40:33.597Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2027-01-01T22:40:33.597Z"}

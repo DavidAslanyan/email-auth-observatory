@@ -2,14 +2,14 @@
   "date": "2027-01-01",
   "listId": "N2Q8W",
   "domainsObserved": 100000,
-  "unknownRate": 0.00621,
+  "unknownRate": 0.00622,
   "degraded": false,
   "totals": {
     "spf": {
       "present": 71361,
       "allQualifier": {
         "-all": 32181,
-        "~all": 35659,
+        "~all": 35658,
         "?all": 1469,
         "+all": 23
       },
@@ -32,8 +32,8 @@
     "mtaSts": {
       "present": 2140,
       "mode": {
-        "testing": 813,
-        "enforce": 954,
+        "testing": 814,
+        "enforce": 955,
         "none": 23
       }
     },
@@ -58,7 +58,7 @@
           "present": 32107,
           "allQualifier": {
             "-all": 13743,
-            "~all": 17082,
+            "~all": 17081,
             "?all": 554,
             "+all": 7
           },
@@ -643,7 +643,7 @@
           "present": 13,
           "mode": {
             "enforce": 4,
-            "testing": 6,
+            "testing": 7,
             "none": 1
           }
         },
@@ -736,7 +736,7 @@
         "mtaSts": {
           "present": 146,
           "mode": {
-            "enforce": 96,
+            "enforce": 97,
             "testing": 26
           }
         },
@@ -26381,7 +26381,7 @@
           "present": 26141,
           "allQualifier": {
             "-all": 11612,
-            "~all": 12865,
+            "~all": 12864,
             "?all": 744,
             "+all": 14
           },
@@ -26452,8 +26452,8 @@
         "mtaSts": {
           "present": 582,
           "mode": {
-            "testing": 219,
-            "enforce": 279,
+            "testing": 220,
+            "enforce": 280,
             "none": 9
           }
         },
@@ -27343,7 +27343,7 @@
           "present": 63777,
           "allQualifier": {
             "-all": 28291,
-            "~all": 32360,
+            "~all": 32359,
             "?all": 1321,
             "+all": 21
           },
@@ -27366,8 +27366,8 @@
         "mtaSts": {
           "present": 1846,
           "mode": {
-            "enforce": 810,
-            "testing": 700,
+            "enforce": 811,
+            "testing": 701,
             "none": 20
           }
         },

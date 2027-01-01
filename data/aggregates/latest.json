@@ -6,9 +6,9 @@
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71362,
+      "present": 71361,
       "allQualifier": {
-        "-all": 32182,
+        "-all": 32181,
         "~all": 35659,
         "?all": 1469,
         "+all": 23
@@ -32,7 +32,7 @@
     "mtaSts": {
       "present": 2140,
       "mode": {
-        "testing": 812,
+        "testing": 813,
         "enforce": 954,
         "none": 23
       }
@@ -55,9 +55,9 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 32108,
+          "present": 32107,
           "allQualifier": {
-            "-all": 13744,
+            "-all": 13743,
             "~all": 17082,
             "?all": 554,
             "+all": 7
@@ -505,7 +505,7 @@
         "mtaSts": {
           "present": 24,
           "mode": {
-            "testing": 6,
+            "testing": 7,
             "enforce": 8
           }
         },
@@ -26405,7 +26405,7 @@
           "present": 608,
           "mode": {
             "enforce": 300,
-            "testing": 193,
+            "testing": 194,
             "none": 5
           }
         },
@@ -26426,9 +26426,9 @@
       "domainsObserved": 13133,
       "totals": {
         "spf": {
-          "present": 13031,
+          "present": 13030,
           "allQualifier": {
-            "-all": 8451,
+            "-all": 8450,
             "~all": 4270,
             "?all": 77,
             "+all": 1
@@ -27294,9 +27294,9 @@
       "domainsObserved": 1000,
       "totals": {
         "spf": {
-          "present": 765,
+          "present": 764,
           "allQualifier": {
-            "-all": 437,
+            "-all": 436,
             "~all": 275,
             "?all": 18
           },
@@ -27319,7 +27319,7 @@
         "mtaSts": {
           "present": 33,
           "mode": {
-            "testing": 11,
+            "testing": 12,
             "enforce": 19
           }
         },

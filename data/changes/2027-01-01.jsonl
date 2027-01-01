@@ -258,3 +258,6 @@
 {"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2027-01-01T22:40:33.597Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"removed","from":"-","to":null,"ts":"2027-01-01T22:40:33.597Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2027-01-01T22:40:33.597Z"}
+{"domain":"rmg.co.uk","rank":20149,"field":"mtaSts.mode","kind":"added","from":null,"to":"enforce","ts":"2027-01-01T23:51:42.997Z"}
+{"domain":"vpl.ca","rank":67388,"field":"mtaSts.mode","kind":"added","from":null,"to":"testing","ts":"2027-01-01T23:51:42.997Z"}
+{"domain":"zonakids.com","rank":94654,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2027-01-01T23:51:42.997Z"}

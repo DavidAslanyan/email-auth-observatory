@@ -32,7 +32,7 @@
     "mtaSts": {
       "present": 2139,
       "mode": {
-        "testing": 813,
+        "testing": 812,
         "enforce": 954,
         "none": 23
       }
@@ -41,8 +41,8 @@
       "present": 2576
     },
     "dnssec": {
-      "unsigned": 91007,
-      "signed": 8770,
+      "unsigned": 91006,
+      "signed": 8771,
       "unknown": 223
     },
     "mx": {
@@ -90,8 +90,8 @@
           "present": 1197
         },
         "dnssec": {
-          "unsigned": 42221,
-          "signed": 3276,
+          "unsigned": 42220,
+          "signed": 3277,
           "unknown": 99
         },
         "mx": {
@@ -505,7 +505,7 @@
         "mtaSts": {
           "present": 24,
           "mode": {
-            "testing": 7,
+            "testing": 6,
             "enforce": 8
           }
         },
@@ -26405,7 +26405,7 @@
           "present": 608,
           "mode": {
             "enforce": 299,
-            "testing": 194,
+            "testing": 193,
             "none": 5
           }
         },
@@ -26650,8 +26650,8 @@
           "present": 102
         },
         "dnssec": {
-          "unsigned": 2927,
-          "signed": 316
+          "unsigned": 2926,
+          "signed": 317
         },
         "mx": {
           "present": 3243,
@@ -27319,7 +27319,7 @@
         "mtaSts": {
           "present": 33,
           "mode": {
-            "testing": 12,
+            "testing": 11,
             "enforce": 19
           }
         },
@@ -27327,8 +27327,8 @@
           "present": 43
         },
         "dnssec": {
-          "unsigned": 895,
-          "signed": 105
+          "unsigned": 894,
+          "signed": 106
         },
         "mx": {
           "present": 702,

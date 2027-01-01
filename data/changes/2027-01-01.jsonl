@@ -129,3 +129,7 @@
 {"domain":"atomicat.pro","rank":99432,"field":"spf.present","kind":"modified","from":true,"to":false,"ts":"2027-01-01T07:07:35.799Z"}
 {"domain":"atomicat.pro","rank":99432,"field":"spf.allQualifier","kind":"removed","from":"~","to":null,"ts":"2027-01-01T07:07:35.799Z"}
 {"domain":"atomicat.pro","rank":99432,"field":"spf.exceedsLookupLimit","kind":"removed","from":false,"to":null,"ts":"2027-01-01T07:07:35.799Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.present","kind":"modified","from":false,"to":true,"ts":"2027-01-01T07:53:54.055Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2027-01-01T07:53:54.055Z"}
+{"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2027-01-01T07:53:54.055Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2027-01-01T07:53:54.055Z"}

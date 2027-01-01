@@ -6,9 +6,9 @@
   "degraded": false,
   "totals": {
     "spf": {
-      "present": 71356,
+      "present": 71357,
       "allQualifier": {
-        "-all": 32179,
+        "-all": 32180,
         "~all": 35654,
         "?all": 1470,
         "+all": 23
@@ -41,8 +41,8 @@
       "present": 2576
     },
     "dnssec": {
-      "unsigned": 91006,
-      "signed": 8771,
+      "unsigned": 91007,
+      "signed": 8770,
       "unknown": 223
     },
     "mx": {
@@ -55,9 +55,9 @@
       "domainsObserved": 45596,
       "totals": {
         "spf": {
-          "present": 32104,
+          "present": 32105,
           "allQualifier": {
-            "-all": 13742,
+            "-all": 13743,
             "~all": 17078,
             "?all": 554,
             "+all": 7
@@ -90,8 +90,8 @@
           "present": 1197
         },
         "dnssec": {
-          "unsigned": 42220,
-          "signed": 3277,
+          "unsigned": 42221,
+          "signed": 3276,
           "unknown": 99
         },
         "mx": {
@@ -26426,9 +26426,9 @@
       "domainsObserved": 13131,
       "totals": {
         "spf": {
-          "present": 13027,
+          "present": 13028,
           "allQualifier": {
-            "-all": 8447,
+            "-all": 8448,
             "~all": 4270,
             "?all": 77,
             "+all": 1
@@ -26650,8 +26650,8 @@
           "present": 102
         },
         "dnssec": {
-          "unsigned": 2926,
-          "signed": 317
+          "unsigned": 2927,
+          "signed": 316
         },
         "mx": {
           "present": 3243,
@@ -27294,9 +27294,9 @@
       "domainsObserved": 1000,
       "totals": {
         "spf": {
-          "present": 764,
+          "present": 765,
           "allQualifier": {
-            "-all": 436,
+            "-all": 437,
             "~all": 275,
             "?all": 18
           },
@@ -27327,8 +27327,8 @@
           "present": 43
         },
         "dnssec": {
-          "unsigned": 894,
-          "signed": 106
+          "unsigned": 895,
+          "signed": 105
         },
         "mx": {
           "present": 702,

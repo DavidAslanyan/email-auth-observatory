@@ -133,3 +133,5 @@
 {"domain":"disneyplus.com","rank":805,"field":"spf.allQualifier","kind":"added","from":null,"to":"-","ts":"2027-01-01T07:53:54.055Z"}
 {"domain":"disneyplus.com","rank":805,"field":"spf.exceedsLookupLimit","kind":"added","from":null,"to":false,"ts":"2027-01-01T07:53:54.055Z"}
 {"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"signed","to":"unsigned","ts":"2027-01-01T07:53:54.055Z"}
+{"domain":"bankofamerica.com","rank":889,"field":"dnssec","kind":"modified","from":"unsigned","to":"signed","ts":"2027-01-01T17:08:49.953Z"}
+{"domain":"mail.ru","rank":12,"field":"mtaSts.mode","kind":"removed","from":"testing","to":null,"ts":"2027-01-01T17:08:49.953Z"}
